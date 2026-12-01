@@ -4,5 +4,19 @@ dbt_packages/
 logs/
 .user.yml
 
-# local env
+# local credentials and env (never commit)
 .env
+profiles.yml
+*service-account*.json
+*-key.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
